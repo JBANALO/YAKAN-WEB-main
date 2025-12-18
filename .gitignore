@@ -15,7 +15,11 @@
 /node_modules
 /public/build
 /public/hot
+# /public/storage is a symlink, keep ignored
 /public/storage
+# Allow uploads and storage images to be tracked
+!/public/uploads
+!/storage/app/public
 /storage/*.key
 /storage/pail
 /vendor
